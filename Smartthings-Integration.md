@@ -1,6 +1,6 @@
-## Smartthings Integration
-
 Smartthings support is beta status right now follow the rough steps below to get it setup.
+
+**Note:** Smartthings support is only available in the smartthings branch and not currently in the master branch. Switch to that branch to use it.
 
 1. Setup a Smartthings developer account at [Smartthings Developers](https://graph.api.smartthings.com)
 
